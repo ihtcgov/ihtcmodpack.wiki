@@ -1,0 +1,1 @@
+note: this wiki is not official, and it's only about the modpack and not the city itself, to go there, go to https://ihtcpedia.fandom.com.
